@@ -1,0 +1,69 @@
+{
+  "components": [
+    {
+      "name": "Button",
+      "description": "Mock Button component",
+      "version": "0.1.0"
+    },
+    {
+      "name": "Input",
+      "description": "Mock Input component",
+      "version": "0.1.0"
+    },
+    {
+      "name": "Select",
+      "description": "Mock Select component",
+      "version": "0.1.0"
+    },
+    {
+      "name": "Checkbox",
+      "description": "Mock Checkbox component",
+      "version": "0.1.0"
+    },
+    {
+      "name": "Toggle",
+      "description": "Mock Toggle component",
+      "version": "0.1.0"
+    },
+    {
+      "name": "Card",
+      "description": "Mock Card component",
+      "version": "0.1.0"
+    },
+    {
+      "name": "Modal",
+      "description": "Mock Modal component",
+      "version": "0.1.0"
+    },
+    {
+      "name": "InfoList",
+      "description": "Mock InfoList component",
+      "version": "0.1.0"
+    },
+    {
+      "name": "LayoutGrid",
+      "description": "Mock LayoutGrid component",
+      "version": "0.1.0"
+    },
+    {
+      "name": "Sidebar",
+      "description": "Mock Sidebar component",
+      "version": "0.1.0"
+    },
+    {
+      "name": "BarChart",
+      "description": "Mock BarChart component",
+      "version": "0.1.0"
+    },
+    {
+      "name": "LineChart",
+      "description": "Mock LineChart component",
+      "version": "0.1.0"
+    },
+    {
+      "name": "StackedBarChart",
+      "description": "Mock StackedBarChart component",
+      "version": "0.1.0"
+    }
+  ]
+}

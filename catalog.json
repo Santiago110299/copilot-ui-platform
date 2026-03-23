@@ -1,0 +1,149 @@
+{
+  "version": "0.1.0",
+  "components": [
+    {
+      "name": "Button",
+      "description": "Botón estándar para acciones primarias y secundarias del usuario.",
+      "props": {
+        "variant": "primary | secondary | danger | ghost",
+        "disabled": "boolean",
+        "onClick": "function",
+        "children": "ReactNode"
+      },
+      "usage": "<Button variant=\"primary\">Guardar cambios</Button>"
+    },
+    {
+      "name": "Input",
+      "description": "Campo de entrada de texto estándar.",
+      "props": {
+        "value": "string",
+        "placeholder": "string",
+        "disabled": "boolean",
+        "onChange": "function"
+      },
+      "usage": "<Input placeholder=\"Buscar cliente...\" />"
+    },
+    {
+      "name": "Select",
+      "description": "Selector desplegable de opciones.",
+      "props": {
+        "options": "Array<{ label: string; value: string }>",
+        "value": "string",
+        "disabled": "boolean",
+        "onChange": "function"
+      },
+      "usage": "<Select options={[{ label: 'Activo', value: 'active' }, { label: 'Inactivo', value: 'inactive' }]} />"
+    },
+    {
+      "name": "Checkbox",
+      "description": "Control para selección booleana.",
+      "props": {
+        "checked": "boolean",
+        "disabled": "boolean",
+        "onChange": "function"
+      },
+      "usage": "<Checkbox />"
+    },
+    {
+      "name": "Toggle",
+      "description": "Interruptor visual para activar o desactivar un estado.",
+      "props": {
+        "checked": "boolean",
+        "disabled": "boolean",
+        "onChange": "function"
+      },
+      "usage": "<Toggle />"
+    },
+    {
+      "name": "Card",
+      "description": "Contenedor visual para agrupar contenido relacionado.",
+      "props": {
+        "children": "ReactNode"
+      },
+      "usage": "<Card><p>Total de ventas</p></Card>"
+    },
+    {
+      "name": "Modal",
+      "description": "Ventana modal para acciones puntuales o confirmaciones.",
+      "props": {
+        "open": "boolean",
+        "title": "string",
+        "onClose": "function",
+        "children": "ReactNode"
+      },
+      "usage": "<Modal title=\"Confirmar acción\"><p>¿Desea continuar?</p></Modal>"
+    },
+    {
+      "name": "InfoList",
+      "description": "Lista de información en formato clave–valor.",
+      "props": {
+        "items": "Array<{ label: string; value: string }>"
+      },
+      "usage": "<InfoList items={[{ label: 'Cliente', value: 'ACME Corp' }, { label: 'Estado', value: 'Activo' }]} />"
+    },
+    {
+      "name": "LayoutGrid",
+      "description": "Sistema de layout basado en grilla para construir pantallas.",
+      "props": {
+        "columns": "number",
+        "children": "ReactNode"
+      },
+      "usage": "<LayoutGrid columns={2}><Card /><Card /></LayoutGrid>"
+    },
+    {
+      "name": "Sidebar",
+      "description": "Contenedor lateral para navegación o filtros.",
+      "props": {
+        "children": "ReactNode"
+      },
+      "usage": "<Sidebar><p>Menú principal</p></Sidebar>"
+    },
+    {
+      "name": "DataTable",
+      "description": "Tabla de datos estructurados.",
+      "props": {
+        "columns": "Array<{ key: string; label: string }>",
+        "data": "Array<any>"
+      },
+      "usage": "<DataTable columns={[{ key: 'name', label: 'Nombre' }, { key: 'status', label: 'Estado' }]} data={rows} />"
+    },
+    {
+      "name": "TreeTable",
+      "description": "Tabla jerárquica con nodos expandibles.",
+      "props": {
+        "data": "Array<TreeNode>",
+        "defaultExpanded": "boolean"
+      },
+      "usage": "<TreeTable data={treeData} defaultExpanded />"
+    },
+    {
+      "name": "BarChart",
+      "description": "Gráfico de barras para comparaciones.",
+      "props": {
+        "data": "Array<any>",
+        "xKey": "string",
+        "yKey": "string"
+      },
+      "usage": "<BarChart data={data} xKey=\"name\" yKey=\"value\" />"
+    },
+    {
+      "name": "LineChart",
+      "description": "Gráfico de líneas para visualizar tendencias.",
+      "props": {
+        "data": "Array<any>",
+        "xKey": "string",
+        "yKey": "string"
+      },
+      "usage": "<LineChart data={data} xKey=\"date\" yKey=\"value\" />"
+    },
+    {
+      "name": "StackedBarChart",
+      "description": "Gráfico de barras apiladas para comparar composición.",
+      "props": {
+        "data": "Array<any>",
+        "keys": "string[]"
+      },
+      "usage": "<StackedBarChart data={data} keys={[\"planned\", \"actual\"]} />"
+    }
+  ]
+}
